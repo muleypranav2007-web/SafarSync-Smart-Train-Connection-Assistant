@@ -1,0 +1,8 @@
+{
+  "name": "SafarSync – Smart Train Connection Assistant",
+  "description": "Railway connection risk monitoring dashboard with delay simulation, safety buffers, smart alerts, alternative train suggestions, and an AWS-ready EventBridge, Lambda, DynamoDB, and SNS backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
