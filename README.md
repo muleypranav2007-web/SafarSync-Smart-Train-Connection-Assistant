@@ -350,11 +350,11 @@ If you downloaded the project ZIP, extract it and open a terminal in the project
 Alternatively, clone your repository:
 
 ```bash
-git clone <your-repository-url>
+git clone [https://github.com/muleypranav2007-web/SafarSync-Smart-Train-Connection-Assistant]
 cd safarsync
 ```
 
-Replace `<your-repository-url>` with the URL of your own repository.
+Replace `https://github.com/muleypranav2007-web/SafarSync-Smart-Train-Connection-Assistant` with the URL of your own repository.
 
 ### Step 2: Install dependencies
 
@@ -460,9 +460,11 @@ The railway data included in the current prototype is demonstration data and sho
 | 3    | Ruchika Bambal | 
 
 
-**Hackathon Name:** To be added
-**Team Name:** DATANINJA
-**Project:** SafarSync – Smart Train Connection Assistant
+**Hackathon Name :** WeMakeDevs × AWS Builder Center
+
+**Team Name :** DATANINJA
+
+**Project :** SafarSync – Smart Train Connection Assistant!
 
 ---
 
